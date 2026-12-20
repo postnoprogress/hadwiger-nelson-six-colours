@@ -1,0 +1,8 @@
+{
+ "check_certificate.out": 1,
+ "control_refuse.out": 0,
+ "control_pritikin.out": 0,
+ "example_check_relaxed_2.out": 12,
+ "check_relaxed.out": 511,
+ "check_relaxed_2.out": 470
+}

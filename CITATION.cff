@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Hadwiger–Nelson problem: Six colours suffice for every unit-distance graph in the plane with at most 18,132 vertices"
+authors:
+  - family-names: Wagner
+    given-names: Maximilian
+  - name: "Claude (Anthropic)"
+date-released: 2026-12-20
+version: "1.0"
+doi: 10.5281/zenodo.25459312
+repository-code: "https://github.com/postnoprogress/hadwiger-nelson-six-colours"
+license:
+  - CC-BY-SA-4.0
+  - GPL-3.0-only
+keywords:
+  - Hadwiger-Nelson problem
+  - chromatic number of the plane
+  - unit-distance graph
+  - partial colouring
+  - Lean 4

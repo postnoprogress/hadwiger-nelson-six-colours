@@ -1,0 +1,9 @@
+tiles 12 diameters <= 1 (exact); patches 120 convex, diameter < 1 (exact); D = 2^68; translates 15; mode round-up 2^-320; lmax 10 refine pt 1 pp 5 tau 0
+patch overlaps subtracted: 0 pairs, area 0.000000e+00
+q = 410657020497049031030333541276829 / 7352055815468987118131295591049723904
+q ~ 5.5856080368e-05
+patch-tile: cert intervals charged 38783, own intervals charged 0, cert intervals with area 0 235; nodes 102642
+patch-patch ordered pairs with nonzero charge 324, intervals charged 600
+p_patch_tile <= 1.3951767036e-08  p_patch_patch <= 7.2807970462e-11  p <= 1.4024575006e-08
+N = 17491 (largest N with N q + M(N) p < 1, exact)
+EXIT 0

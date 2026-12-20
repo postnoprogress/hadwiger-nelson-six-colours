@@ -1,0 +1,21 @@
+# The statement "the plane has a periodic partial k-colouring with uncoloured density at
+# most d", the certificate format, its checker, the soundness theorem and the corollary.
+# See README.md. Lean and Mathlib v4.34.1.
+# Never build Mathlib from source: run `lake exe cache get` first.
+
+name = "hn_lean"
+defaultTargets = ["HN"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "HN"
+
